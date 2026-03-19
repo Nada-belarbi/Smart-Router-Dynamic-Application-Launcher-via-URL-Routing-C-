@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Smart_Router": {
+      "commandName": "Project",
+      "commandLineArgs": "smartshopexec://run?topic=wearing_parts/trigger&env=qa&extAppId=117836&partEventOpId=91140951&sso=504019402&user=GP_SS_BOUROGNE_USER1%20%20&job=41442888&op=1020&sn=L1AA019178&pn=131E4439P005M&partDesc=MACHINING%20T2%206F.03&partRev=04&frame=6F.03&line=RPBKT&wc=A59&equipment=A59.1\n "
+    }
+  }
+}
